@@ -29,7 +29,7 @@
 - 🎓 Currently pursuing **BCA** at **Eastern Institute for Integrated Learning in Management Kolkata**.
 - 💻 Passionate about Full Stack Development.
 - 🤖 Cyber Security Enthusiast exploring the wolrd of Cyber Security,Web Development, and App Development.
-- 🚀 Building projects, and growing as a future technology professional.
+- 🚀 Building projects & learning in public.
 
 ---
 
